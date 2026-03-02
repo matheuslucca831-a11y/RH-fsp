@@ -1,0 +1,7 @@
+email,nome,cargo,matricula,senha
+admin@admin.com,Administrador,Gestor Máximo,0001,1
+1,Matheus,Gestor Máximo,1234,
+2,Funcionário,Funcionário,1234,
+3,Enfermeiro,Enfermeiro,123,
+4,Supervisor,Supervisor,123,
+5,Gestor Máximo,Gestor Máximo,123,
